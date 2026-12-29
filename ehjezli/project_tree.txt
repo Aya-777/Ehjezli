@@ -1,0 +1,54 @@
+ehjezli/
+├── public/
+├── src/
+│   ├── app/
+│   │   ├── layouts/
+│   │   │   ├── AuthLayout.tsx
+│   │   │   └── MainLayout.tsx
+│   │   ├── providers/
+│   │   │   ├── AppProviders.tsx
+│   │   │   ├── QueryProvider.tsx
+│   │   │   └── ThemeProvider.tsx
+│   │   ├── router/
+│   │   │   └── index.tsx
+│   │   └── styles/
+│   │       └── index.css
+│   ├── assets/
+│   ├── features/
+│   │   └── tasks/
+│   │       ├── api/
+│   │       ├── components/
+│   │       ├── hooks/
+│   │       ├── locales/
+│   │       ├── types/
+│   │       └── index.ts
+│   ├── pages/
+│   │   └── SmokeTestPage.tsx
+│   ├── shared/
+│   │   ├── api/
+│   │   │   └── httpClient.ts
+│   │   ├── components/
+│   │   ├── config/
+│   │   │   └── env.ts
+│   │   ├── i18n/
+│   │   │   ├── locales/
+│   │   │   │   ├── ar/
+│   │   │   │   │   └── common.json
+│   │   │   │   └── en/
+│   │   │   │       └── common.json
+│   │   │   └── index.ts
+│   │   ├── lib/
+│   │   └── utils/
+│   └── main.tsx
+├── .env
+├── .env.example
+├── .gitignore
+├── eslint.config.js
+├── index.html
+├── package.json
+├── project_tree.txt
+├── README.md
+├── tsconfig.app.json
+├── tsconfig.json
+├── tsconfig.node.json
+└── vite.config.ts
