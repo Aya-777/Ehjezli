@@ -4,7 +4,7 @@ import resourcesToBackend from 'i18next-resources-to-backend';
 
 const LANG_STORAGE_KEY = 'app-lang';
 
-function syncDocumentDirection(lng: string) {
+function syncDocumentDirection(lng: string = 'en') {
   const isRtl = lng.startsWith('ar');
   document.documentElement.dir = isRtl ? 'rtl' : 'ltr';
   document.documentElement.lang = lng;
