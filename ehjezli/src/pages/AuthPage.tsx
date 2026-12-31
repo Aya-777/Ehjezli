@@ -11,19 +11,13 @@ import {
 import ar from '../features/auth/locales/ar.json';
 import en from '../features/auth/locales/en.json';
 import logo from '../features/auth/assets/logo.png';
+import { useLanguage } from '@/app/providers/LanguageProvider';
 
 export function AuthPage() {
   const [activeTab, setActiveTab] = useState<AuthTab>('login');
-  const [lang, setLang] = useState<'ar' | 'en'>('ar');
+  const { lang } = useLanguage();
 
   const t = lang === 'ar' ? ar : en;
-
-  const handleToggleLanguage = () => {
-    const nextLang = lang === 'ar' ? 'en' : 'ar';
-    setLang(nextLang);
-    document.documentElement.dir = nextLang === 'ar' ? 'rtl' : 'ltr';
-    document.documentElement.lang = nextLang;
-  };
 
   const handleLogin = (values: LoginFormValues) => {
     // TODO: Connect to React Query login mutation in src/features/auth/hooks/
@@ -36,7 +30,7 @@ export function AuthPage() {
   };
 
   return (
-    <AuthLayout currentLang={lang} onToggleLanguage={handleToggleLanguage}>
+    <AuthLayout>
       {/* Brand Header */}
       <div className="mb-6 flex flex-col items-center text-center">
         {/* Logo */}

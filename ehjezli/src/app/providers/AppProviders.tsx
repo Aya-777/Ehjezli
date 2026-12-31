@@ -1,11 +1,14 @@
 import type { ReactNode } from 'react';
-import { ThemeProvider } from './ThemeProvider';
+import { LanguageProvider } from './LanguageProvider';
 import { QueryProvider } from './QueryProvider';
+import { ThemeProvider } from './ThemeProvider';
 
 export function AppProviders({ children }: { children: ReactNode }) {
   return (
     <ThemeProvider>
-      <QueryProvider>{children}</QueryProvider>
+      <LanguageProvider>
+        <QueryProvider>{children}</QueryProvider>
+      </LanguageProvider>
     </ThemeProvider>
   );
 }
