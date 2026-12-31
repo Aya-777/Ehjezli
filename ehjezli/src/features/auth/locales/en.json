@@ -1,0 +1,47 @@
+{
+  "brandName": "Ehjezly",
+  "brandSubtitle": "EHJEZLY RESERVATION",
+  "loginTagline": "Your gateway to the finest dining experiences and exclusive table reservations in Syria",
+  "registerTagline": "Create your account and enjoy premium hospitality and exclusive table bookings",
+  "tabs": {
+    "login": "Sign In",
+    "register": "Create Account"
+  },
+  "fields": {
+    "identifier": "Phone Number or Email",
+    "identifierPlaceholder": "09X XXX XXXX",
+    "fullName": "Full Name (First & Last)",
+    "fullNamePlaceholder": "e.g. Kareem Al-Mansour",
+    "required": "Required",
+    "phone": "Phone Number",
+    "phoneHint": "For fast booking confirmation",
+    "password": "Password",
+    "passwordHint": "At least 8 characters",
+    "confirmPassword": "Confirm Password"
+  },
+  "passwordStrength": {
+    "label": "Strength:",
+    "weak": "Weak",
+    "fair": "Fair",
+    "good": "Good",
+    "strong": "Very Strong",
+    "hint": "Letters, numbers & symbols"
+  },
+  "actions": {
+    "rememberMe": "Remember me on this device",
+    "forgotPassword": "Forgot password?",
+    "loginSubmit": "Sign In",
+    "registerSubmit": "Create Account",
+    "browseAsGuest": "Browse as guest & explore top restaurants"
+  },
+  "consents": {
+    "termsPrefix": "By continuing you agree to our",
+    "terms": "Terms of Service",
+    "and": "and",
+    "privacy": "Privacy Policy",
+    "acceptTerms": "I agree to the Terms of Service, Privacy Policy, and Data Protection",
+    "vipTitle": "Private Club & Table Availability Alerts",
+    "vipDescription": "Receive exclusive tasting invitations and last-minute table alerts via WhatsApp and email"
+  },
+  "securityNote": "Your personal data is fully encrypted and protected under SSL 256 international security standards"
+}

@@ -1,9 +1,9 @@
 import { createBrowserRouter } from 'react-router-dom';
-import { SmokeTestPage } from '@/pages/SmokeTestPage';
+import { AuthPage } from '@/pages/AuthPage';
 
 export const router = createBrowserRouter([
   {
     path: '/',
-    element: <SmokeTestPage />,
+    element: <AuthPage />,
   },
 ]);
