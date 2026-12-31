@@ -1,5 +1,6 @@
-import { useEffect, useState, type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import { Globe, Moon, Sun } from 'lucide-react';
+import { useTheme } from '../providers/ThemeProvider';
 
 interface AuthLayoutProps {
   children: ReactNode;
@@ -7,30 +8,12 @@ interface AuthLayoutProps {
   onToggleLanguage: () => void;
 }
 
-type Theme = 'light' | 'dark';
-
-function getInitialTheme(): Theme {
-  const saved = localStorage.getItem('ehjezli-theme');
-  if (saved === 'light' || saved === 'dark') return saved;
-  return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-}
-
 export function AuthLayout({
   children,
   currentLang,
   onToggleLanguage,
 }: AuthLayoutProps) {
-  const [theme, setTheme] = useState<Theme>(getInitialTheme);
-
-  useEffect(() => {
-    const root = document.documentElement;
-    root.classList.toggle('dark', theme === 'dark');
-    localStorage.setItem('ehjezli-theme', theme);
-  }, [theme]);
-
-  const handleToggleTheme = () => {
-    setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'));
-  };
+  const { theme, toggleTheme } = useTheme();
 
   return (
     <div className="relative min-h-svh w-full overflow-x-hidden bg-background text-text-primary transition-colors">
@@ -45,7 +28,7 @@ export function AuthLayout({
         <header className="mb-4 flex items-center justify-end gap-2">
           <button
             type="button"
-            onClick={handleToggleTheme}
+            onClick={toggleTheme}
             aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
             className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-border bg-surface/90 text-text-primary shadow-xs backdrop-blur-xs transition-colors hover:border-primary/40 hover:text-primary"
           >
