@@ -15,7 +15,7 @@ export function AuthLayout({ children }: AuthLayoutProps) {
     <div className="relative min-h-svh w-full overflow-x-hidden bg-background text-text-primary transition-colors">
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 top-0 h-72 bg-gradient-to-b from-primary/15 via-primary/5 to-transparent"
+        className="pointer-events-none absolute inset-x-0 top-0 h-72 bg-linear-to-b from-primary/15 via-primary/5 to-transparent"
       />
 
       <div className="relative mx-auto flex min-h-svh w-full max-w-md flex-col px-4 py-6 sm:px-6">
