@@ -1,0 +1,13 @@
+:root {
+  --primary: #873b48;
+  --secondary: #944452;
+  --background: #f7f5f5;
+  --surface: #ffffff;
+  --text-primary: #30282b;
+  --text-secondary: #95888c;
+  --border: #e7e0e2;
+  --info: #3b82f6;
+  --warning: #f59e0b;
+
+  color-scheme: light;
+}

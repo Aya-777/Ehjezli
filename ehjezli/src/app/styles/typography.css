@@ -1,0 +1,108 @@
+@layer components {
+  /* Display / Page Titles */
+  .displayBold {
+    font-family: var(--font-sans);
+    font-size: 2.25rem; /* 36px */
+    font-weight: 700;
+  }
+
+  /* Headings */
+  .h1Bold {
+    font-family: var(--font-sans);
+    font-size: 1.875rem; /* 30px */
+    font-weight: 700;
+  }
+
+  .h2Bold {
+    font-family: var(--font-sans);
+    font-size: 1.5rem; /* 24px */
+    font-weight: 700;
+  }
+
+  .h2SemiBold {
+    font-family: var(--font-sans);
+    font-size: 1.5rem; /* 24px */
+    font-weight: 600;
+  }
+
+  .h3Bold {
+    font-family: var(--font-sans);
+    font-size: 1.25rem; /* 20px */
+    font-weight: 700;
+  }
+
+  .h3SemiBold {
+    font-family: var(--font-sans);
+    font-size: 1.25rem; /* 20px */
+    font-weight: 600;
+  }
+
+  /* Body */
+  .bodyRegular {
+    font-family: var(--font-sans);
+    font-size: 1rem; /* 16px */
+    font-weight: 400;
+  }
+
+  .bodyMedium {
+    font-family: var(--font-sans);
+    font-size: 1rem; /* 16px */
+    font-weight: 500;
+  }
+
+  .bodySemiBold {
+    font-family: var(--font-sans);
+    font-size: 1rem; /* 16px */
+    font-weight: 600;
+  }
+
+  .bodyBold {
+    font-family: var(--font-sans);
+    font-size: 1rem; /* 16px */
+    font-weight: 700;
+  }
+
+  /* Small */
+  .smallRegular {
+    font-family: var(--font-sans);
+    font-size: 0.875rem; /* 14px */
+    font-weight: 400;
+  }
+
+  .smallMedium {
+    font-family: var(--font-sans);
+    font-size: 0.875rem; /* 14px */
+    font-weight: 500;
+  }
+
+  .smallSemiBold {
+    font-family: var(--font-sans);
+    font-size: 0.875rem; /* 14px */
+    font-weight: 600;
+  }
+
+  .smallBold {
+    font-family: var(--font-sans);
+    font-size: 0.875rem; /* 14px */
+    font-weight: 700;
+  }
+
+  /* Caption / Extra Small */
+  .captionRegular {
+    font-family: var(--font-sans);
+    font-size: 0.75rem; /* 12px */
+    font-weight: 400;
+  }
+
+  .captionMedium {
+    font-family: var(--font-sans);
+    font-size: 0.75rem; /* 12px */
+    font-weight: 500;
+  }
+
+  .captionBold {
+    font-family: var(--font-sans);
+    font-size: 0.75rem; /* 12px */
+    font-weight: 700;
+  }
+}

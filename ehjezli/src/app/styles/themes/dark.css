@@ -1,0 +1,13 @@
+.dark {
+  --primary: #873b48;
+  --secondary: #944452;
+  --background: #211d20;
+  --surface: #2d272b;
+  --text-primary: #f7f5f5;
+  --text-secondary: #a99da1;
+  --border: #443a3f;
+  --info: #3b82f6;
+  --warning: #f59e0b;
+
+  color-scheme: dark;
+}
