@@ -2,15 +2,15 @@ import i18n from 'i18next';
 import { initReactI18next } from 'react-i18next';
 import resourcesToBackend from 'i18next-resources-to-backend';
 
-const LANG_STORAGE_KEY = 'app-lang';
+const LANG_STORAGE_KEY = 'ehjezli-lang';
 
-function syncDocumentDirection(lng: string = 'en') {
+function syncDocumentDirection(lng: string = 'ar') {
   const isRtl = lng.startsWith('ar');
   document.documentElement.dir = isRtl ? 'rtl' : 'ltr';
   document.documentElement.lang = lng;
 }
 
-const savedLang = localStorage.getItem(LANG_STORAGE_KEY) || 'en';
+const savedLang = localStorage.getItem(LANG_STORAGE_KEY) || 'ar';
 
 i18n
   .use(
@@ -24,7 +24,7 @@ i18n
   .use(initReactI18next)
   .init({
     lng: savedLang,
-    fallbackLng: 'en',
+    fallbackLng: 'ar',
     ns: ['common'],
     defaultNS: 'common',
     interpolation: {

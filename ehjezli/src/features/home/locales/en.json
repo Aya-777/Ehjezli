@@ -1,0 +1,25 @@
+{
+  "introTitle": "Book the best table...",
+  "introHighlight": "and skip the night's worry.",
+  "introDescription": "Secure your table at the capital's top restaurants, authentic Shami terraces and breathtaking views — in seconds, with no waiting.",
+  "search": {
+    "date": "Night date",
+    "datePlaceholder": "Today",
+    "guests": "Guests & seating",
+    "guestsValue": "{{count}} guests • Main seating",
+    "time": "Ideal time",
+    "timeValue": "Evening • {{time}}",
+    "submit": "Find me a table"
+  },
+  "moods": {
+    "title": "By the mood of the night",
+    "viewAll": "View all"
+  },
+  "restaurant": {
+    "slotsTitle": "Available times tonight:",
+    "reviews": "reviews",
+    "book": "Confirm booking"
+  },
+  "footerQuote": "\"A lover of Damascus, when hungry, is fed by the scent of jasmine\"",
+  "footerBrand": "Ehjezly • Damascus' finest nights"
+}
