@@ -1,6 +1,6 @@
-import type { Language } from '@/app/providers/LanguageProvider';
+import type { Localized } from '@/shared/types/i18n.types';
 
-export type Localized = Record<Language, string>;
+export type { Localized };
 
 export interface MoodChip {
   id: string;
@@ -38,4 +38,10 @@ export interface HomeSection {
   title: Localized;
   subtitle: Localized;
   items: TableCardItem[];
+}
+
+export interface BookingSearchValues {
+  date: string;
+  guests: number;
+  time: string;
 }

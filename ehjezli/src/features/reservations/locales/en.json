@@ -1,0 +1,33 @@
+{
+  "title": "My reservations",
+  "subtitle": "Your booked tables for Damascus' finest nights",
+  "tabs": { "upcoming": "Upcoming", "past": "Past", "cancelled": "Cancelled" },
+  "status": {
+    "confirmed": "Confirmed",
+    "pending": "Awaiting final confirmation",
+    "completed": "Completed",
+    "cancelled": "Cancelled"
+  },
+  "fields": {
+    "date": "Date",
+    "time": "Time",
+    "remaining": "Time until your night:",
+    "reservationStatus": "Status:",
+    "pendingNote": "Waiting for host confirmation"
+  },
+  "actions": {
+    "scan": "Scan barcode (at entrance)",
+    "modify": "Modify booking",
+    "cancel": "Cancel",
+    "directions": "Directions",
+    "call": "Call",
+    "rebook": "Book again",
+    "share": "Share"
+  },
+  "empty": "No reservations here",
+  "cta": {
+    "eyebrow": "A new night?",
+    "title": "Book a new table to your taste",
+    "description": "The best fountain and Shami terrace seats await you"
+  }
+}

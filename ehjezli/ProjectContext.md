@@ -75,3 +75,11 @@ Defined in `@layer components` using camelCase naming:
 - **No Per-Page CSS Files:** Use Tailwind utilities + `typography.css`; only add custom CSS for complex animations or rules Tailwind cannot express.
 - **Shared Logic:** Put reusable helpers in `src/shared/utils/` and reusable UI primitives in `src/shared/components/`.
 - **i18n Ready:** Keep all user-facing text in `locales/{ar,en}.json` files; consume language state via `useLanguage()`.
+## Structure Conventions
+- **Pages are composition only:** src/pages/* just wire a feature hook to components. State/handlers live in eatures/<feature>/hooks/use<Feature>Page.ts.
+- **Navigation:** route paths in src/app/navigation/routes.ts, bottom-nav config in 
+avItems.ts, active state in useBottomNav.ts, router in src/app/router.
+- **Layout:** MainLayout composes HomeHeader / SimpleHeader / BottomNav from src/app/layouts/components/ (strings in layouts/locales/).
+- **Shared UI (src/shared/components/):** Button (+ uttonStyles), IconButton, Badge, Chip, SectionHeader, HorizontalScroller, CoverImage, SelectField, SegmentedTabs, CarouselDots, PriceLevel, PreferenceToggles.
+- **Shared helpers:** useLocale({ ar, en }) (lang, t, formatTime), useAutoRotate, cn, ormatTime, illTemplate, Localized type.
+- **Feature layout:** components/, hooks/, data/, locales/, 	ypes/, constants.ts, index.ts.
