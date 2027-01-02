@@ -15,5 +15,5 @@ export const NAV_ITEMS: NavItemConfig[] = [
   { id: 'restaurants', icon: UtensilsCrossed, to: ROUTES.home },
   { id: 'hotels', icon: BedDouble, to: ROUTES.hotels, disabled: true },
   { id: 'bookings', icon: CalendarCheck, to: ROUTES.reservations },
-  { id: 'account', icon: User, to: ROUTES.auth },
+  { id: 'account', icon: User, to: ROUTES.account },
 ];

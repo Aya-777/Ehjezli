@@ -3,6 +3,7 @@ export const ROUTES = {
   hotels: '/hotels',
   reservations: '/reservations',
   auth: '/auth',
+  account: '/account',
 } as const;
 
 export type AppRoute = (typeof ROUTES)[keyof typeof ROUTES];

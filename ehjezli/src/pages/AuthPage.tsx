@@ -1,5 +1,7 @@
 import { useState } from 'react';
 import { Lock } from 'lucide-react';
+import { useNavigate } from 'react-router-dom';
+import { ROUTES } from '@/app/navigation/routes';
 import { AuthLayout } from '../app/layouts/AuthLayout';
 import {
   LoginForm,
@@ -16,6 +18,7 @@ import { useLanguage } from '@/app/providers/LanguageProvider';
 export function AuthPage() {
   const [activeTab, setActiveTab] = useState<AuthTab>('login');
   const { lang } = useLanguage();
+  const navigate = useNavigate();
 
   const t = lang === 'ar' ? ar : en;
 
@@ -91,7 +94,7 @@ export function AuthPage() {
             lang={lang}
             onSubmit={handleLogin}
             onForgotPassword={() => console.log('Forgot password')}
-            onBrowseAsGuest={() => console.log('Browse as guest')}
+            onBrowseAsGuest={() => navigate(ROUTES.home)}
           />
         ) : (
           <RegisterForm lang={lang} onSubmit={handleRegister} />

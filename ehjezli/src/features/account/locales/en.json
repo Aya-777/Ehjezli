@@ -1,0 +1,16 @@
+{
+  "name": "Majd Al-Shami",
+  "phone": "+963 944 ••• 812",
+  "editProfile": "Edit profile & data",
+  "stats": { "completed": "Completed bookings", "favorites": "Favorite restaurants", "loyalty": "Loyalty cards" },
+  "sections": { "bookings": "Bookings & favorites", "settings": "Settings & app", "support": "Support & safety" },
+  "items": {
+    "favPlaces": { "title": "My favorite places", "subtitle": "Beit Al-Sham, Bab Touma, Bab Sharqi" },
+    "myBookings": { "title": "My bookings", "subtitle": "All confirmed, completed and cancelled bookings" },
+    "notifications": { "title": "Alerts & booking reminders", "subtitle": "Message reminder 2 hours before" },
+    "settings": { "title": "Settings" },
+    "join": { "title": "Join as a restaurant", "subtitle": "Fill in your details and join the platform" },
+    "terms": { "title": "Terms & privacy policy", "subtitle": "Keeping your bookings and data private" },
+    "logout": { "title": "Log out", "subtitle": "Safe sign-out from this device" }
+  }
+}
