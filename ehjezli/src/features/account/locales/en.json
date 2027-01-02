@@ -1,16 +1,82 @@
 {
   "name": "Majd Al-Shami",
   "phone": "+963 944 ••• 812",
+  "guestName": "Guest",
+  "guestHint": "You are browsing as a guest",
   "editProfile": "Edit profile & data",
-  "stats": { "completed": "Completed bookings", "favorites": "Favorite restaurants", "loyalty": "Loyalty cards" },
-  "sections": { "bookings": "Bookings & favorites", "settings": "Settings & app", "support": "Support & safety" },
+  "loginReal": {
+    "title": "Log in with a real account",
+    "subtitle": "Sign in or create an account to book and save favorites"
+  },
+  "stats": {
+    "completed": "Completed bookings",
+    "favorites": "Favorite restaurants",
+    "loyalty": "Loyalty cards"
+  },
+  "sections": {
+    "bookings": "Bookings & favorites",
+    "settings": "Settings & app",
+    "support": "Support & safety"
+  },
   "items": {
-    "favPlaces": { "title": "My favorite places", "subtitle": "Beit Al-Sham, Bab Touma, Bab Sharqi" },
-    "myBookings": { "title": "My bookings", "subtitle": "All confirmed, completed and cancelled bookings" },
-    "notifications": { "title": "Alerts & booking reminders", "subtitle": "Message reminder 2 hours before" },
-    "settings": { "title": "Settings" },
-    "join": { "title": "Join as a restaurant", "subtitle": "Fill in your details and join the platform" },
-    "terms": { "title": "Terms & privacy policy", "subtitle": "Keeping your bookings and data private" },
-    "logout": { "title": "Log out", "subtitle": "Safe sign-out from this device" }
+    "favPlaces": {
+      "title": "My favorite places",
+      "subtitle": "Beit Al-Sham, Bab Touma, Bab Sharqi"
+    },
+    "myBookings": {
+      "title": "My bookings",
+      "subtitle": "All confirmed, completed and cancelled bookings"
+    },
+    "notifications": {
+      "title": "Alerts & booking reminders",
+      "subtitle": "Message reminder 2 hours before"
+    },
+    "settings": {
+      "title": "Settings"
+    },
+    "join": {
+      "title": "Join as a restaurant",
+      "subtitle": "Fill in your details and join the platform"
+    },
+    "terms": {
+      "title": "Terms & privacy policy",
+      "subtitle": "Keeping your bookings and data private"
+    },
+    "logout": {
+      "title": "Log out",
+      "subtitle": "Safe sign-out from this device"
+    }
+  },
+  "edit": {
+    "title": "Edit profile",
+    "save": "Save",
+    "back": "Back",
+    "uploadPhoto": "Upload new photo",
+    "removePhoto": "Remove photo",
+    "personal": "Personal information",
+    "fullName": "Full name",
+    "nickname": "Nickname (for bookings)",
+    "nicknameHint": "This name will be used when restaurants arrange your bookings.",
+    "birthDate": "Date of birth",
+    "city": "Current city",
+    "cities": {
+      "damascus": "Damascus (Syria)",
+      "aleppo": "Aleppo (Syria)",
+      "homs": "Homs (Syria)",
+      "latakia": "Latakia (Syria)"
+    },
+    "contact": "Contact & verification",
+    "phone": "Verified mobile number",
+    "verified": "Verified",
+    "change": "Change",
+    "email": "Email",
+    "emailHint": "Used for notifications",
+    "security": "Security & privacy",
+    "password": "Password",
+    "passwordHint": "Updated 2 months ago",
+    "update": "Update",
+    "sms": "Two-step verification via SMS",
+    "smsHint": "Extra protection for your bookings",
+    "namePlaceholder": "Your name"
   }
 }

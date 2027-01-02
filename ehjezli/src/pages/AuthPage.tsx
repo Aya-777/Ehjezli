@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Lock } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 import { ROUTES } from '@/app/navigation/routes';
+import { accountActions } from '@/features/account/store';
 import { AuthLayout } from '../app/layouts/AuthLayout';
 import {
   LoginForm,
@@ -25,11 +26,15 @@ export function AuthPage() {
   const handleLogin = (values: LoginFormValues) => {
     // TODO: Connect to React Query login mutation in src/features/auth/hooks/
     console.log('Login payload:', values);
+    accountActions.setGuest(false);
+    navigate(ROUTES.account);
   };
 
   const handleRegister = (values: RegisterFormValues) => {
     // TODO: Connect to React Query register mutation in src/features/auth/hooks/
     console.log('Register payload:', values);
+    accountActions.setGuest(false);
+    navigate(ROUTES.account);
   };
 
   return (
@@ -94,7 +99,10 @@ export function AuthPage() {
             lang={lang}
             onSubmit={handleLogin}
             onForgotPassword={() => console.log('Forgot password')}
-            onBrowseAsGuest={() => navigate(ROUTES.home)}
+            onBrowseAsGuest={() => {
+              accountActions.setGuest(true);
+              navigate(ROUTES.home);
+            }}
           />
         ) : (
           <RegisterForm lang={lang} onSubmit={handleRegister} />

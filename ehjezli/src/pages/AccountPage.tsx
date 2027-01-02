@@ -3,7 +3,6 @@ import { useNavigate } from 'react-router-dom';
 import {
   Bell,
   BadgeCheck,
-  Camera,
   CheckCircle2,
   ChevronLeft,
   ChevronRight,
@@ -16,14 +15,16 @@ import {
   Settings,
   ShieldCheck,
   Star,
-  User,
+  LogIn,
   type LucideIcon,
 } from 'lucide-react';
 import { MainLayout } from '@/app/layouts/MainLayout';
 import { ROUTES } from '@/app/navigation/routes';
 import { accountLocales } from '@/features/account/locales';
+import { PhotoPicker } from '@/features/account/components/PhotoPicker';
+import { accountActions, useAccount } from '@/features/account/store';
 import { useLocale } from '@/shared/hooks/useLocale';
-import { cn } from '@/shared/utils/cn';
+import { ToggleSwitch } from '@/shared/components/ToggleSwitch';
 
 function SectionTitle({ children }: { children: ReactNode }) {
   return <h2 className="smallBold mt-6 mb-2 px-1 text-primary">{children}</h2>;
@@ -67,6 +68,7 @@ function Row({ icon: Icon, title, subtitle, onClick, trailing, Chevron }: RowPro
 export function AccountPage() {
   const { t, lang } = useLocale(accountLocales);
   const navigate = useNavigate();
+  const { isGuest, profile } = useAccount();
   const [remindersOn, setRemindersOn] = useState(false);
   // In RTL the "forward" chevron points left.
   const Chevron = lang === 'ar' ? ChevronLeft : ChevronRight;
@@ -78,33 +80,34 @@ export function AccountPage() {
         <section className="rounded-2xl border border-border bg-surface p-4 shadow-sm">
           <div className="flex items-center gap-3">
             <div className="relative">
-              <div className="flex h-16 w-16 items-center justify-center rounded-full bg-primary/10 text-primary">
-                <User className="h-8 w-8" />
-              </div>
-              <button
-                type="button"
-                aria-label="Change photo"
-                className="absolute -end-1 -bottom-1 flex h-6 w-6 items-center justify-center rounded-full bg-primary text-white"
-              >
-                <Camera className="h-3 w-3" />
-              </button>
+              {isGuest ? (
+                <PhotoPicker photo={null} onChange={() => {}} size="sm" badgeOnly />
+              ) : (
+                <PhotoPicker
+                  photo={profile.photo}
+                  onChange={(photo) => accountActions.updateProfile({ photo })}
+                  size="sm"
+                  badgeOnly
+                />
+              )}
             </div>
             <div className="min-w-0">
               <p className="h2Bold flex items-center gap-1.5 text-text-primary">
-                {t.name}
-                <BadgeCheck className="h-4 w-4 text-primary" />
+                {isGuest ? t.guestName : profile.fullName || t.name}
+                {!isGuest && <BadgeCheck className="h-4 w-4 text-primary" />}
               </p>
               <p className="captionRegular text-text-secondary" dir="ltr">
-                {t.phone}
+                {isGuest ? t.guestHint : t.phone}
               </p>
             </div>
           </div>
           <button
             type="button"
+            onClick={() => navigate(isGuest ? ROUTES.auth : ROUTES.editProfile)}
             className="smallSemiBold mt-4 flex w-full items-center justify-center gap-2 rounded-lg bg-primary py-2.5 text-white transition-colors hover:bg-secondary"
           >
-            {t.editProfile}
-            <FilePenLine className="h-4 w-4" />
+            {isGuest ? t.loginReal.title : t.editProfile}
+            {isGuest ? <LogIn className="h-4 w-4" /> : <FilePenLine className="h-4 w-4" />}
           </button>
         </section>
 
@@ -151,23 +154,11 @@ export function AccountPage() {
             title={t.items.notifications.title}
             subtitle={t.items.notifications.subtitle}
             trailing={
-              <button
-                type="button"
-                role="switch"
-                aria-checked={remindersOn}
-                onClick={() => setRemindersOn((v) => !v)}
-                className={cn(
-                  'relative h-6 w-11 shrink-0 rounded-full transition-colors',
-                  remindersOn ? 'bg-primary' : 'bg-border',
-                )}
-              >
-                <span
-                  className={cn(
-                    'absolute top-0.5 h-5 w-5 rounded-full bg-white transition-all',
-                    remindersOn ? 'start-[1.375rem]' : 'start-0.5',
-                  )}
-                />
-              </button>
+              <ToggleSwitch
+                checked={remindersOn}
+                onChange={setRemindersOn}
+                aria-label={t.items.notifications.title}
+              />
             }
           />
           <Row Chevron={Chevron} icon={Settings} title={t.items.settings.title} />
@@ -189,10 +180,13 @@ export function AccountPage() {
           />
           <Row
             Chevron={Chevron}
-            icon={LogOut}
-            title={t.items.logout.title}
-            subtitle={t.items.logout.subtitle}
-            onClick={() => navigate(ROUTES.auth)}
+            icon={isGuest ? LogIn : LogOut}
+            title={isGuest ? t.loginReal.title : t.items.logout.title}
+            subtitle={isGuest ? t.loginReal.subtitle : t.items.logout.subtitle}
+            onClick={() => {
+              if (!isGuest) accountActions.setGuest(false);
+              navigate(ROUTES.auth);
+            }}
           />
         </Card>
       </div>
